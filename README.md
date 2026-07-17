@@ -4,44 +4,18 @@ I'm a DevOps Engineer and Software Developer focused on building reliable infras
 
 ## About
 
-I enjoy designing and operating scalable systems while also developing the applications that run on them. My interests include cloud infrastructure, automation, CI/CD, containerization, backend development, and modern web technologies.
+I enjoy designing, automating, and operating scalable platforms while also developing the applications that run on them. I like bridging the gap between development and operations by building systems that are simple to deploy, easy to maintain, and resilient in production.
 
-## Technologies I enjoy
+Most of my work revolves around TypeScript, React, Next.js, NestJS, and PostgreSQL, alongside technologies such as Docker, Kubernetes, ArgoCD, Terraform, Ansible, GitHub Actions, GitLab CI, Prometheus, and Grafana.
 
-### Development
+## Philosophy
 
-- TypeScript
-- React
-- Next.js
-- NestJS
-- PostgreSQL
-
-### DevOps & Infrastructure
-
-- Docker
-- Kubernetes
-- ArgoCD
-- Linux
-- Terraform
-- Ansible
-- GitHub Actions
-- GitLab CI
-- Prometheus
-- Grafana
-
-## What I value
-
-- Automation over manual work
-- Infrastructure as Code
-- Reliability and observability
-- Clean architecture
-- Performance
-- Continuous learning
+I believe in automation over repetitive work, Infrastructure as Code, clean architecture, and observability from day one. My goal is to build systems that are reliable, scalable, and enjoyable to work on.
 
 ## Current focus
 
-Building cloud-native applications, automating infrastructure, improving CI/CD pipelines, and creating systems that are reliable, scalable, and easy to operate.
+I'm currently focused on cloud-native infrastructure, Kubernetes, GitOps, CI/CD automation, and building software that remains simple, efficient, and maintainable as it grows.
 
-## Contact
+## Website
 
-- Website: https://dtetu.dev
+https://dtetu.dev
